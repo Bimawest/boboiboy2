@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:gravity="center"
+android:background="#222">
+<Button android:id="@+id/btn_battle" android:layout_width="280dp" android:layout_height="60dp" android:text="BATTLE" android:layout_margin="10dp"/>
+<Button android:id="@+id/btn_toko" android:layout_width="280dp" android:layout_height="60dp" android:text="TOKO" android:layout_margin="10dp"/>
+<Button android:id="@+id/btn_deck" android:layout_width="280dp" android:layout_height="60dp" android:text="PENGATURAN DECK" android:layout_margin="10dp"/>
+<Button android:id="@+id/btn_about" android:layout_width="280dp" android:layout_height="60dp" android:text="ABOUT" android:layout_margin="10dp"/>
+</LinearLayout>
